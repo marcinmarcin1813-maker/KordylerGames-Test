@@ -1,0 +1,11 @@
+name: Kordyler Test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Test GitHub Actions
+        run: echo "KordylerGames - Actions OK"
